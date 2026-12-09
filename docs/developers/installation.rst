@@ -56,5 +56,9 @@ visit.
    The configuration including the scripts is cached for five minutes per
    language. Saving or deleting a script in the admin clears the cache.
 
+The banner doesn't know about iframes or third party scripts which are
+part of your templates or of user generated content; they are still loaded
+without asking. Wrap them as described in :doc:`embedding`.
+
 Next, :doc:`link your privacy policy <privacy-policy-page>`, which the
 banner's description refers to.

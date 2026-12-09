@@ -26,7 +26,10 @@ accepting everything. feincms3-cookiecontrol takes a different approach:
   track anyone.
 - **Consent for embedded content.** Visitors who refused non-essential
   cookies can still choose to watch a single YouTube video or to use a
-  newsletter signup form, provider by provider.
+  newsletter signup form, provider by provider. This only applies to content
+  which is embedded using the package's :doc:`embedding helpers
+  <developers/embedding>`; adding the banner alone doesn't change how
+  existing iframes and scripts in your templates are loaded.
 - **Small.** The whole banner is a single script of less than 4 KiB.
 
 Despite its name feincms3-cookiecontrol works with any Django project; only

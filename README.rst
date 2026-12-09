@@ -17,7 +17,9 @@ have given their consent.
 - Everything is served by your own website; the banner loads nothing from
   external servers.
 - Visitors can consent to embedded content (videos, maps, forms) provider by
-  provider.
+  provider, if the content is embedded using the package's embedding helpers;
+  adding the banner alone doesn't affect iframes and scripts in your
+  templates.
 - Editors manage the tracking scripts in the Django admin.
 - Support for both implementations of Google Consent Mode.
 

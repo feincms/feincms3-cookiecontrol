@@ -7,6 +7,14 @@ are often embedded directly from the provider's servers. Loading them
 transfers personal data such as the visitor's IP address to the provider, and
 the provider may set its own cookies.
 
+.. important::
+   This only works for content which your developers embed using the
+   functionality described here, e.g. in a video element of your pages.
+   Adding the cookie banner alone doesn't change anything about iframes or
+   scripts which are part of the website's templates, and HTML code pasted
+   into a text field is loaded without asking. Ask your developers which
+   parts of your website are covered.
+
 Visitors who clicked **Accept all cookies** see such content right away. All
 other visitors see a short notice instead, naming the provider and linking to
 the provider's privacy policy:
