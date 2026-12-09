@@ -86,7 +86,7 @@ class TestCustomProviders:
             del _providers[name]
 
     def test_embed_with_handlerless_provider(self, provider):
-        """Custom providers do not have to specify a "handler" (see the README)"""
+        """Custom providers do not have to specify a "handler" (see the docs)"""
         provider(
             "some-provider",
             {

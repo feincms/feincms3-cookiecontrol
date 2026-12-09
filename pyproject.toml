@@ -54,6 +54,7 @@ optional-dependencies.tests = [
   "pytest-playwright",
   "requests",
 ]
+urls.Documentation = "https://feincms3-cookiecontrol.readthedocs.io/"
 urls.Homepage = "https://github.com/feincms/feincms3-cookiecontrol/"
 
 [tool.hatch]

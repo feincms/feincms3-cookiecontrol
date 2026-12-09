@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Moved the documentation from the README to Read the Docs, with separate
+  parts for site owners and editors and for developers.
+
 ## 1.9 (2026-10-25)
 
 - Added Python 3.15 and Django 6.1.

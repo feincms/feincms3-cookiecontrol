@@ -7,6 +7,10 @@
   and the deprecated `src/gcm.js` — frontend sources.
 - `feincms3_cookiecontrol/static/f3cc.js` and `static/f3cc/*.js` — **generated**
   bundles which are committed to the repository. Never edit them by hand.
+- `docs/` — the Sphinx documentation (published on Read the Docs), split
+  into a part for site owners and editors (`docs/site-owners/`) and one for
+  developers (`docs/developers/`). Build it with `tox -e docs`; warnings are
+  errors. Document user visible changes there, not in the README.
 - `tests/testapp/` — the test project. Tests marked `e2e` drive a real browser
   through playwright.
 
