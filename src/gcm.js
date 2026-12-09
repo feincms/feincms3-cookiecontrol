@@ -12,5 +12,5 @@ gtag("consent", "default", {
 
 console.warn(
   "f3cc/gcm.js is deprecated and will be removed; paste the consent defaults " +
-    "snippet from the feincms3-cookiecontrol README into the script instead.",
+    "snippet from https://feincms3-cookiecontrol.readthedocs.io/en/latest/developers/consent-mode.html into the script instead.",
 )

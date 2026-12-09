@@ -5,7 +5,8 @@
  * Manager to be loaded on every page, before the visitor has decided
  * anything. GTM is contacted (and receives the IP address, the user agent and
  * the URL) regardless of the decision; "denied" only means that Google sets no
- * cookies and sends cookieless pings instead. Read the README before using it.
+ * cookies and sends cookieless pings instead. Read the documentation
+ * (docs/developers/consent-mode.rst) before using it.
  *
  * Has to be loaded synchronously, before the GTM snippet.
  */
